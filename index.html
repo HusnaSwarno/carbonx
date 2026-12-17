@@ -1,0 +1,805 @@
+<!DOCTYPE html>
+<html lang="en" class="scroll-smooth">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Carbon-X UiTM | Harnessing Intelligence for Sustainable Solutions</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600&family=Plus+Jakarta+Sans:wght@600;700;800&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <style>
+        body { font-family: 'Inter', sans-serif; }
+        h1, h2, h3, h4 { font-family: 'Plus Jakarta Sans', sans-serif; }
+        
+        .initiative-card, .team-card, .prog-card {
+            transition: all 0.35s cubic-bezier(0.4, 0, 0.2, 1);
+        }
+        .hidden-card {
+            display: none !important;
+        }
+        @keyframes modalFadeIn {
+            from { opacity: 0; transform: scale(0.95); }
+            to { opacity: 1; transform: scale(1); }
+        }
+        .modal-animate {
+            animation: modalFadeIn 0.25s ease-out forwards;
+        }
+    </style>
+</head>
+<body class="bg-slate-50 text-slate-800 antialiased selection:bg-emerald-600 selection:text-white">
+
+    <!-- NAVBAR -->
+    <header id="navbar" class="sticky top-0 z-50 bg-white/95 backdrop-blur-md border-b border-slate-200 transition-shadow duration-300">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="flex justify-between items-center h-20">
+
+
+             <a href="#home" class="flex items-center space-x-3 group">
+    <img src="logo-carbonx.jpg" alt="Carbon-X UiTM Logo" class="h-14 w-auto object-contain group-hover:scale-105 transition">
+</a>
+
+
+                <nav class="hidden lg:flex space-x-6 items-center">
+                    <a href="#home" class="text-sm font-medium text-slate-600 hover:text-emerald-700 transition">Home</a>
+                    <a href="#about" class="text-sm font-medium text-slate-600 hover:text-emerald-700 transition">About & Vision</a>
+                    <a href="#initiatives" class="text-sm font-medium text-slate-600 hover:text-emerald-700 transition">Initiatives</a>
+                    <a href="#team" class="text-sm font-medium text-slate-600 hover:text-emerald-700 transition">Research Team</a>
+                    <a href="#programmes" class="text-sm font-semibold text-emerald-700 transition">Programmes</a>
+                    <a href="#simulator" class="text-sm font-medium text-slate-600 hover:text-emerald-700 transition">Simulator</a>
+                    <a href="#contact" class="px-5 py-2.5 rounded-full bg-slate-900 text-white text-sm font-medium hover:bg-emerald-700 transition shadow-sm">
+                        Contact Us
+                    </a>
+                </nav>
+
+                <button id="mobile-menu-btn" class="lg:hidden text-slate-700 hover:text-emerald-700 focus:outline-none">
+                    <i class="fas fa-bars text-2xl"></i>
+                </button>
+            </div>
+        </div>
+        <!-- Mobile Menu -->
+        <div id="mobile-menu" class="hidden lg:hidden bg-white border-b border-slate-200 px-6 py-4 space-y-3">
+            <a href="#home" class="block text-sm font-medium text-slate-600">Home</a>
+            <a href="#about" class="block text-sm font-medium text-slate-600">About & Vision</a>
+            <a href="#initiatives" class="block text-sm font-medium text-slate-600">Initiatives</a>
+            <a href="#team" class="block text-sm font-medium text-slate-600">Research Team</a>
+            <a href="#programmes" class="block text-sm font-semibold text-emerald-700">Programmes</a>
+            <a href="#simulator" class="block text-sm font-medium text-slate-600">Simulator</a>
+            <a href="#contact" class="block text-sm font-semibold text-slate-900">Contact Us</a>
+        </div>
+    </header>
+
+    <!-- HERO SECTION -->
+    <section id="home" class="relative overflow-hidden bg-gradient-to-br from-slate-950 via-teal-950 to-emerald-950 text-white py-24 lg:py-32">
+        <div class="absolute inset-0 opacity-15 bg-[radial-gradient(#10b981_1px,transparent_1px)] [background-size:24px_24px]"></div>
+        
+        <div class="relative max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 text-center">
+            <span class="inline-block py-1.5 px-4 rounded-full bg-emerald-500/20 border border-emerald-400/30 text-emerald-300 text-xs font-bold tracking-widest uppercase mb-6">
+                Research Excellence Entities • UiTM
+            </span>
+            <h1 class="text-4xl sm:text-5xl lg:text-6xl font-extrabold tracking-tight mb-6 leading-tight">
+                CARBON-X <span class="text-transparent bg-clip-text bg-gradient-to-r from-emerald-400 to-teal-200">UiTM</span>
+            </h1>
+            <p class="text-xl sm:text-2xl font-light text-emerald-100 italic mb-8">
+                "Harnessing Intelligence for Sustainable Solutions"
+            </p>
+            <p class="max-w-3xl mx-auto text-slate-300 text-base sm:text-lg leading-relaxed mb-10">
+                A premier multidisciplinary research group at the Faculty of Chemical Engineering, Universiti Teknologi MARA (UiTM) Shah Alam—integrating Artificial Intelligence and data-driven analytics with core chemical engineering principles.
+            </p>
+
+<!-- TAMBAH PAUTAN LINKEDIN DI SINI -->
+<div class="mb-10">
+    <a href="https://www.linkedin.com/in/carbonxuitm/" target="_blank" rel="noopener noreferrer" class="inline-flex items-center gap-2 text-sm font-medium text-emerald-300 hover:text-white transition underline-offset-4 hover:underline">
+        <i class="fab fa-linkedin text-base text-sky-400"></i>
+        <span>Connect with Carbon-X UiTM on LinkedIn</span>
+        <i class="fas fa-external-link-alt text-[10px] opacity-75"></i>
+    </a>
+</div>
+
+            <div class="flex flex-col sm:flex-row justify-center gap-4">
+                <a href="#programmes" class="px-8 py-3.5 rounded-lg bg-emerald-500 hover:bg-emerald-400 text-slate-950 font-bold text-sm transition shadow-lg shadow-emerald-500/25">
+                    Latest Programmes & Outreach
+                </a>
+                <a href="#team" class="px-8 py-3.5 rounded-lg bg-white/10 hover:bg-white/20 border border-white/20 text-white font-semibold text-sm transition flex items-center justify-center gap-2">
+                    Meet Our Research Team
+                </a>
+            </div>
+        </div>
+    </section>
+
+    <!-- ABOUT, MISSION & VISION -->
+    <section id="about" class="py-20 bg-white">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="grid lg:grid-cols-12 gap-12 items-center">
+                <div class="lg:col-span-6">
+                    <h2 class="text-xs font-bold tracking-widest text-emerald-700 uppercase mb-2">Our Research Portfolio</h2>
+                    <h3 class="text-3xl sm:text-4xl font-bold text-slate-900 mb-6">Shaping a Low-Carbon, Sustainable Energy Future</h3>
+                    <p class="text-slate-600 leading-relaxed mb-4">
+                        Carbon-X drives transformative advancements in the energy and environmental sectors by combining Artificial Intelligence (AI) and data-driven analytics with core chemical engineering fundamentals.
+                    </p>
+                    <p class="text-slate-600 leading-relaxed mb-6">
+                        Our research focuses on scalable, low-carbon solutions specifically in <strong>Carbon Capture and Utilization (CCU)</strong>, <strong>complex system optimization</strong>, and <strong>advanced materials innovation</strong> to minimize industrial carbon footprints.
+                    </p>
+                    <div class="flex flex-wrap gap-2.5">
+                        <span class="px-3.5 py-1.5 bg-emerald-50 text-emerald-800 border border-emerald-200 rounded-full text-xs font-semibold">Carbon Capture & Utilization (CCU)</span>
+                        <span class="px-3.5 py-1.5 bg-teal-50 text-teal-800 border border-teal-200 rounded-full text-xs font-semibold">Complex System Optimization</span>
+                        <span class="px-3.5 py-1.5 bg-sky-50 text-sky-800 border border-sky-200 rounded-full text-xs font-semibold">Advanced Materials</span>
+                    </div>
+                </div>
+
+                <!-- Interactive Mission/Vision Tabs -->
+                <div class="lg:col-span-6 bg-slate-50 rounded-2xl p-8 border border-slate-200 shadow-sm">
+                    <div class="flex border-b border-slate-200 mb-6">
+                        <button onclick="switchMV('mission')" id="tab-mission" class="pb-3 px-4 text-sm font-bold border-b-2 border-emerald-600 text-emerald-700 transition">
+                            <i class="fas fa-bullseye mr-2"></i>Our Mission
+                        </button>
+                        <button onclick="switchMV('vision')" id="tab-vision" class="pb-3 px-4 text-sm font-semibold border-b-2 border-transparent text-slate-500 hover:text-slate-800 transition">
+                            <i class="fas fa-eye mr-2"></i>Our Vision
+                        </button>
+                    </div>
+                    <div id="content-mission" class="space-y-4">
+                        <h4 class="text-xl font-bold text-slate-900">Driving Resource-Efficient Innovation</h4>
+                        <p class="text-slate-600 leading-relaxed">
+                            To advance research, teaching, and collaboration in energy and environmental engineering through data-driven methods, materials innovation, and sustainable strategies for a low-carbon, resource-efficient future.
+                        </p>
+                    </div>
+                    <div id="content-vision" class="hidden space-y-4">
+                        <h4 class="text-xl font-bold text-slate-900">Leading Technological Advancement</h4>
+                        <p class="text-slate-600 leading-relaxed">
+                            To shape the future of energy and environmental research through sustainable innovations to drive technological advancement.
+                        </p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- INTERACTIVE SUSTAINABILITY & TECHNOLOGY INITIATIVES -->
+    <section id="initiatives" class="py-20 bg-slate-50 border-t border-slate-200">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="text-center max-w-3xl mx-auto mb-10">
+                <h2 class="text-xs font-bold tracking-widest text-emerald-700 uppercase mb-2">Our Specialty & Focus</h2>
+                <h3 class="text-3xl sm:text-4xl font-bold text-slate-900 mb-4">Sustainability & Technology Initiatives</h3>
+                <p class="text-slate-600">Filter by domain or click any card to explore our specialized research capabilities.</p>
+            </div>
+
+            <!-- Filter Buttons -->
+            <div class="flex flex-wrap justify-center gap-2 mb-12">
+                <button onclick="filterInitiatives('all', this)" class="filter-btn px-5 py-2 rounded-full text-xs font-bold bg-emerald-600 text-white shadow-sm transition">
+                    All Pillars
+                </button>
+                <button onclick="filterInitiatives('energy', this)" class="filter-btn px-5 py-2 rounded-full text-xs font-bold bg-white text-slate-600 hover:bg-emerald-50 border border-slate-200 transition">
+                    Energy
+                </button>
+                <button onclick="filterInitiatives('environment', this)" class="filter-btn px-5 py-2 rounded-full text-xs font-bold bg-white text-slate-600 hover:bg-sky-50 border border-slate-200 transition">
+                    Environment
+                </button>
+                <button onclick="filterInitiatives('tech', this)" class="filter-btn px-5 py-2 rounded-full text-xs font-bold bg-white text-slate-600 hover:bg-amber-50 border border-slate-200 transition">
+                    Emerging Tech
+                </button>
+                <button onclick="filterInitiatives('tools', this)" class="filter-btn px-5 py-2 rounded-full text-xs font-bold bg-white text-slate-600 hover:bg-indigo-50 border border-slate-200 transition">
+                    Tools & Methods
+                </button>
+            </div>
+
+            <!-- Cards Grid -->
+            <div class="grid md:grid-cols-2 gap-8">
+                <div data-category="energy" onclick="openModal('Research Pillar Deep-Dive', 'Energy Systems & Forecasting', 'Our Energy pillar develops smart optimization algorithms to seamlessly integrate renewable energy sources into existing industrial grids, paired with AI-driven energy demand and generation forecasting.', ['Optimization for Renewable Integration', 'Energy Forecasting & Predictive Analytics', 'Smart Microgrid Efficiency'])" class="initiative-card cursor-pointer bg-white rounded-2xl p-8 border-t-4 border-emerald-500 shadow-sm hover:shadow-xl hover:-translate-y-1">
+                    <div class="flex justify-between items-start mb-6">
+                        <div class="flex items-center gap-4">
+                            <div class="w-14 h-14 rounded-xl bg-emerald-50 text-emerald-600 flex items-center justify-center text-2xl">
+                                <i class="fas fa-solar-panel"></i>
+                            </div>
+                            <div>
+                                <h4 class="text-xl font-bold text-slate-900">ENERGY</h4>
+                                <p class="text-xs text-slate-500 uppercase tracking-wider font-semibold">Clean & Renewable Systems</p>
+                            </div>
+                        </div>
+                        <span class="text-xs font-semibold text-emerald-600 bg-emerald-50 px-3 py-1 rounded-full">Details <i class="fas fa-arrow-right ml-1"></i></span>
+                    </div>
+                    <ul class="space-y-3 text-slate-700 text-sm">
+                        <li class="flex items-center gap-3"><i class="fas fa-check-circle text-emerald-500"></i> Optimization for Renewable Integration</li>
+                        <li class="flex items-center gap-3"><i class="fas fa-check-circle text-emerald-500"></i> Energy Forecasting</li>
+                    </ul>
+                </div>
+
+                <div data-category="environment" onclick="openModal('Research Pillar Deep-Dive', 'Environmental Engineering & Climate Modelling', 'Focused on circular economy frameworks, transforming industrial waste into valuable resources, predictive climate modelling, and ensuring sustainable water security.', ['Waste Utilization & Valorization', 'Climate Modelling & Carbon Footprint Reduction', 'Water Security & Treatment Systems'])" class="initiative-card cursor-pointer bg-white rounded-2xl p-8 border-t-4 border-sky-500 shadow-sm hover:shadow-xl hover:-translate-y-1">
+                    <div class="flex justify-between items-start mb-6">
+                        <div class="flex items-center gap-4">
+                            <div class="w-14 h-14 rounded-xl bg-sky-50 text-sky-600 flex items-center justify-center text-2xl">
+                                <i class="fas fa-recycle"></i>
+                            </div>
+                            <div>
+                                <h4 class="text-xl font-bold text-slate-900">ENVIRONMENT</h4>
+                                <p class="text-xs text-slate-500 uppercase tracking-wider font-semibold">Resource & Climate Resilience</p>
+                            </div>
+                        </div>
+                        <span class="text-xs font-semibold text-sky-600 bg-sky-50 px-3 py-1 rounded-full">Details <i class="fas fa-arrow-right ml-1"></i></span>
+                    </div>
+                    <ul class="space-y-3 text-slate-700 text-sm">
+                        <li class="flex items-center gap-3"><i class="fas fa-check-circle text-sky-500"></i> Waste Utilization</li>
+                        <li class="flex items-center gap-3"><i class="fas fa-check-circle text-sky-500"></i> Climate Modelling</li>
+                        <li class="flex items-center gap-3"><i class="fas fa-check-circle text-sky-500"></i> Water Security</li>
+                    </ul>
+                </div>
+
+                <div data-category="tech" onclick="openModal('Research Pillar Deep-Dive', 'Emerging Technologies & Industry 4.0', 'Bridging physical chemical processes with digital intelligence through Industry 4.0 sensors, novel nanomaterials for carbon capture, and machine learning models.', ['Industry 4.0 Integration & Digital Twins', 'Advanced Materials for Clean Energy Systems', 'Artificial Intelligence Applications'])" class="initiative-card cursor-pointer bg-white rounded-2xl p-8 border-t-4 border-amber-500 shadow-sm hover:shadow-xl hover:-translate-y-1">
+                    <div class="flex justify-between items-start mb-6">
+                        <div class="flex items-center gap-4">
+                            <div class="w-14 h-14 rounded-xl bg-amber-50 text-amber-600 flex items-center justify-center text-2xl">
+                                <i class="fas fa-microchip"></i>
+                            </div>
+                            <div>
+                                <h4 class="text-xl font-bold text-slate-900">EMERGING TECHNOLOGIES</h4>
+                                <p class="text-xs text-slate-500 uppercase tracking-wider font-semibold">Next-Gen Industrial Innovation</p>
+                            </div>
+                        </div>
+                        <span class="text-xs font-semibold text-amber-600 bg-amber-50 px-3 py-1 rounded-full">Details <i class="fas fa-arrow-right ml-1"></i></span>
+                    </div>
+                    <ul class="space-y-3 text-slate-700 text-sm">
+                        <li class="flex items-center gap-3"><i class="fas fa-check-circle text-amber-500"></i> Industry 4.0 Integration</li>
+                        <li class="flex items-center gap-3"><i class="fas fa-check-circle text-amber-500"></i> Advanced Material for Clean Energy System</li>
+                        <li class="flex items-center gap-3"><i class="fas fa-check-circle text-amber-500"></i> Artificial Intelligence</li>
+                    </ul>
+                </div>
+
+                <div data-category="tools" onclick="openModal('Research Pillar Deep-Dive', 'Core Research Tools & Methodologies', 'Combining rigorous laboratory experimentation with high-performance computational simulations and AI analytics to validate scalable engineering solutions.', ['Computational Modelling & Simulation', 'Artificial Intelligence & Data Analytics', 'Design & Visualization', 'Instrumentation & Experimental Validation'])" class="initiative-card cursor-pointer bg-white rounded-2xl p-8 border-t-4 border-indigo-500 shadow-sm hover:shadow-xl hover:-translate-y-1">
+                    <div class="flex justify-between items-start mb-6">
+                        <div class="flex items-center gap-4">
+                            <div class="w-14 h-14 rounded-xl bg-indigo-50 text-indigo-600 flex items-center justify-center text-2xl">
+                                <i class="fas fa-flask"></i>
+                            </div>
+                            <div>
+                                <h4 class="text-xl font-bold text-slate-900">TOOLS & CAPABILITIES</h4>
+                                <p class="text-xs text-slate-500 uppercase tracking-wider font-semibold">Core Research Methodologies</p>
+                            </div>
+                        </div>
+                        <span class="text-xs font-semibold text-indigo-600 bg-indigo-50 px-3 py-1 rounded-full">Details <i class="fas fa-arrow-right ml-1"></i></span>
+                    </div>
+                    <div class="grid grid-cols-1 sm:grid-cols-2 gap-3 text-slate-700 text-sm">
+                        <div class="flex items-center gap-2.5"><i class="fas fa-laptop-code text-indigo-500"></i> Computational Modelling & Simulation</div>
+                        <div class="flex items-center gap-2.5"><i class="fas fa-brain text-indigo-500"></i> AI & Data Analytics</div>
+                        <div class="flex items-center gap-2.5"><i class="fas fa-drafting-compass text-indigo-500"></i> Design & Visualization</div>
+                        <div class="flex items-center gap-2.5"><i class="fas fa-vial text-indigo-500"></i> Instrumentation & Experimental</div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- OUR RESEARCH TEAM (8 RESEARCHERS) -->
+    <section id="team" class="py-20 bg-white border-t border-slate-200">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="text-center max-w-3xl mx-auto mb-10">
+                <span class="text-xs font-bold tracking-widest text-emerald-700 uppercase">Multidisciplinary Experts</span>
+                <h3 class="text-3xl sm:text-4xl font-bold text-slate-900 mt-2 mb-4">Our Research Team</h3>
+                <p class="text-slate-600">Meet the academic leaders and researchers driving sustainable innovation at the Faculty of Chemical Engineering, UiTM.</p>
+            </div>
+
+            <!-- Search Bar -->
+            <div class="max-w-md mx-auto mb-12 relative">
+                <i class="fas fa-search absolute left-4 top-3.5 text-slate-400 text-sm"></i>
+                <input type="text" id="teamSearchInput" onkeyup="searchTeam()" placeholder="Search by researcher name or expertise (e.g., Waste, Carbon, AI)..." class="w-full pl-11 pr-4 py-3 rounded-full bg-slate-50 border border-slate-200 text-sm focus:outline-none focus:border-emerald-600 focus:bg-white transition shadow-sm">
+            </div>
+
+            <!-- 8 Researchers Grid -->
+            <div id="teamGrid" class="grid sm:grid-cols-2 lg:grid-cols-3 gap-8">
+                
+                <!-- Member 1 -->
+                <div class="team-card bg-slate-50 rounded-2xl p-6 border border-slate-200/80 hover:border-emerald-400 hover:shadow-lg flex flex-col justify-between">
+                    <div>
+                        <div class="flex items-center gap-4 mb-5">
+                            <div class="w-16 h-16 rounded-2xl bg-gradient-to-br from-emerald-700 to-teal-900 text-white flex items-center justify-center font-bold text-xl shadow-sm shrink-0">MS</div>
+                            <div>
+                                <span class="text-[11px] font-bold uppercase tracking-wider text-emerald-700">RESEARCH FELLOW</span>
+                                <h4 class="text-lg font-bold text-slate-900 leading-snug">Ir. Dr. Mohd Saufi Md Zaini</h4>
+                            </div>
+                        </div>
+                        <div class="flex flex-wrap gap-2 mt-4">
+                            <span class="px-3 py-1 bg-white border border-slate-200 rounded-full text-xs font-medium text-slate-700">Carbon Materials</span>
+                            <span class="px-3 py-1 bg-white border border-slate-200 rounded-full text-xs font-medium text-slate-700">Energy Storage</span>
+                            <span class="px-3 py-1 bg-white border border-slate-200 rounded-full text-xs font-medium text-slate-700">Biomass Conversion</span>
+                        </div>
+                    </div>
+                    <div class="mt-6 pt-4 border-t border-slate-200/70 flex justify-between items-center text-xs text-slate-500">
+                        <span>Faculty of Chemical Engineering</span>
+                        <a href="#contact" class="text-emerald-700 font-semibold hover:underline">Collaborate &rarr;</a>
+                    </div>
+                </div>
+
+                <!-- Member 2 -->
+                <div class="team-card bg-slate-50 rounded-2xl p-6 border border-slate-200/80 hover:border-emerald-400 hover:shadow-lg flex flex-col justify-between">
+                    <div>
+                        <div class="flex items-center gap-4 mb-5">
+                            <div class="w-16 h-16 rounded-2xl bg-gradient-to-br from-teal-700 to-emerald-900 text-white flex items-center justify-center font-bold text-xl shadow-sm shrink-0">NS</div>
+                            <div>
+                                <span class="text-[11px] font-bold uppercase tracking-wider text-emerald-700">Research Fellow</span>
+                                <h4 class="text-lg font-bold text-slate-900 leading-snug">Dr. Nor Saiful Hafiz Abdul Habib</h4>
+                            </div>
+                        </div>
+                        <div class="flex flex-wrap gap-2 mt-4">
+                            <span class="px-3 py-1 bg-white border border-slate-200 rounded-full text-xs font-medium text-slate-700">Bio-based Materials</span>
+                            <span class="px-3 py-1 bg-white border border-slate-200 rounded-full text-xs font-medium text-slate-700">Catalysis</span>
+                            <span class="px-3 py-1 bg-white border border-slate-200 rounded-full text-xs font-medium text-slate-700">Sustainable Aviation Fuels</span>
+                        </div>
+                    </div>
+                    <div class="mt-6 pt-4 border-t border-slate-200/70 flex justify-between items-center text-xs text-slate-500">
+                        <span>Faculty of Chemical Engineering</span>
+                        <a href="#contact" class="text-emerald-700 font-semibold hover:underline">Collaborate &rarr;</a>
+                    </div>
+                </div>
+
+                <!-- Member 3 -->
+                <div class="team-card bg-slate-50 rounded-2xl p-6 border border-slate-200/80 hover:border-emerald-400 hover:shadow-lg flex flex-col justify-between">
+                    <div>
+                        <div class="flex items-center gap-4 mb-5">
+                            <div class="w-16 h-16 rounded-2xl bg-gradient-to-br from-emerald-600 to-cyan-800 text-white flex items-center justify-center font-bold text-xl shadow-sm shrink-0">SN</div>
+                            <div>
+                                <span class="text-[11px] font-bold uppercase tracking-wider text-emerald-700">Principal Researcher</span>
+                                <h4 class="text-lg font-bold text-slate-900 leading-snug">Dr. Siti Nurliyana Che Md Hussein</h4>
+                            </div>
+                        </div>
+                        <div class="flex flex-wrap gap-2 mt-4">
+                            <span class="px-3 py-1 bg-white border border-slate-200 rounded-full text-xs font-medium text-slate-700">Enhanced Oil Recovery</span>
+                            <span class="px-3 py-1 bg-white border border-slate-200 rounded-full text-xs font-medium text-slate-700">Nanotechnology</span>
+                            <span class="px-3 py-1 bg-white border border-slate-200 rounded-full text-xs font-medium text-slate-700">Carbon Capture</span>
+                        </div>
+                    </div>
+                    <div class="mt-6 pt-4 border-t border-slate-200/70 flex justify-between items-center text-xs text-slate-500">
+                        <span>Faculty of Chemical Engineering</span>
+                        <a href="#contact" class="text-emerald-700 font-semibold hover:underline">Collaborate &rarr;</a>
+                    </div>
+                </div>
+
+                <!-- Member 4 -->
+                <div class="team-card bg-slate-50 rounded-2xl p-6 border border-slate-200/80 hover:border-emerald-400 hover:shadow-lg flex flex-col justify-between">
+                    <div>
+                        <div class="flex items-center gap-4 mb-5">
+                            <div class="w-16 h-16 rounded-2xl bg-gradient-to-br from-sky-700 to-teal-800 text-white flex items-center justify-center font-bold text-xl shadow-sm shrink-0">MA</div>
+                            <div>
+                                <span class="text-[11px] font-bold uppercase tracking-wider text-emerald-700">Research Fellow</span>
+                                <h4 class="text-lg font-bold text-slate-900 leading-snug">Dr. Mazlinda Ab Rahman</h4>
+                            </div>
+                        </div>
+                        <div class="flex flex-wrap gap-2 mt-4">
+                            <span class="px-3 py-1 bg-white border border-slate-200 rounded-full text-xs font-medium text-slate-700">Fuel Cells</span>
+                            <span class="px-3 py-1 bg-white border border-slate-200 rounded-full text-xs font-medium text-slate-700">Water Reclamation</span>
+                            <span class="px-3 py-1 bg-white border border-slate-200 rounded-full text-xs font-medium text-slate-700">Hydrogen Production</span>
+                        </div>
+                    </div>
+                    <div class="mt-6 pt-4 border-t border-slate-200/70 flex justify-between items-center text-xs text-slate-500">
+                        <span>Faculty of Chemical Engineering</span>
+                        <a href="#contact" class="text-emerald-700 font-semibold hover:underline">Collaborate &rarr;</a>
+                    </div>
+                </div>
+
+                <!-- Member 5 -->
+                <div class="team-card bg-slate-50 rounded-2xl p-6 border border-slate-200/80 hover:border-emerald-400 hover:shadow-lg flex flex-col justify-between">
+                    <div>
+                        <div class="flex items-center gap-4 mb-5">
+                            <div class="w-16 h-16 rounded-2xl bg-gradient-to-br from-indigo-700 to-teal-800 text-white flex items-center justify-center font-bold text-xl shadow-sm shrink-0">RA</div>
+                            <div>
+                                <span class="text-[11px] font-bold uppercase tracking-wider text-emerald-700">Research Fellow</span>
+                                <h4 class="text-lg font-bold text-slate-900 leading-snug">Dr. Rabiatul Adawiyah Ali</h4>
+                            </div>
+                        </div>
+                        <div class="flex flex-wrap gap-2 mt-4">
+                            <span class="px-3 py-1 bg-white border border-slate-200 rounded-full text-xs font-medium text-slate-700">Machine Learning</span>
+                            <span class="px-3 py-1 bg-white border border-slate-200 rounded-full text-xs font-medium text-slate-700">ESG Analytics</span>
+                            <span class="px-3 py-1 bg-white border border-slate-200 rounded-full text-xs font-medium text-slate-700">Process Systems Engineering</span>
+                        </div>
+                    </div>
+                    <div class="mt-6 pt-4 border-t border-slate-200/70 flex justify-between items-center text-xs text-slate-500">
+                        <span>Faculty of Chemical Engineering</span>
+                        <a href="#contact" class="text-emerald-700 font-semibold hover:underline">Collaborate &rarr;</a>
+                    </div>
+                </div>
+
+                <!-- Member 6 -->
+                <div class="team-card bg-slate-50 rounded-2xl p-6 border border-slate-200/80 hover:border-emerald-400 hover:shadow-lg flex flex-col justify-between">
+                    <div>
+                        <div class="flex items-center gap-4 mb-5">
+                            <div class="w-16 h-16 rounded-2xl bg-gradient-to-br from-teal-800 to-slate-800 text-white flex items-center justify-center font-bold text-xl shadow-sm shrink-0">HA</div>
+                            <div>
+                                <span class="text-[11px] font-bold uppercase tracking-wider text-emerald-700">Research Fellow</span>
+                                <h4 class="text-lg font-bold text-slate-900 leading-snug">Dr. Husna Aini Swarno</h4>
+                            </div>
+                        </div>
+                        <div class="flex flex-wrap gap-2 mt-4">
+                            <span class="px-3 py-1 bg-white border border-slate-200 rounded-full text-xs font-medium text-slate-700">Petroleum Engineering</span>
+                            <span class="px-3 py-1 bg-white border border-slate-200 rounded-full text-xs font-medium text-slate-700">CFD OpenFOAM</span>
+                            <span class="px-3 py-1 bg-white border border-slate-200 rounded-full text-xs font-medium text-slate-700">Wind Energy</span>
+                        </div>
+                    </div>
+                    <div class="mt-6 pt-4 border-t border-slate-200/70 flex justify-between items-center text-xs text-slate-500">
+                        <span>Faculty of Chemical Engineering</span>
+                        <a href="#contact" class="text-emerald-700 font-semibold hover:underline">Collaborate &rarr;</a>
+                    </div>
+                </div>
+
+                <!-- Member 7 -->
+                <div class="team-card bg-slate-50 rounded-2xl p-6 border border-slate-200/80 hover:border-emerald-400 hover:shadow-lg flex flex-col justify-between">
+                    <div>
+                        <div class="flex items-center gap-4 mb-5">
+                            <div class="w-16 h-16 rounded-2xl bg-gradient-to-br from-emerald-800 to-slate-900 text-white flex items-center justify-center font-bold text-xl shadow-sm shrink-0">AJ</div>
+                            <div>
+                                <span class="text-[11px] font-bold uppercase tracking-wider text-emerald-700">Research Fellow</span>
+                                <h4 class="text-lg font-bold text-slate-900 leading-snug">Ir. Ts. Dr. Azreen Junaida Abd Aziz</h4>
+                            </div>
+                        </div>
+                        <div class="flex flex-wrap gap-2 mt-4">
+                            <span class="px-3 py-1 bg-white border border-slate-200 rounded-full text-xs font-medium text-slate-700">Solid Oxide Fuel Cells (SOFC)</span>
+                            <span class="px-3 py-1 bg-white border border-slate-200 rounded-full text-xs font-medium text-slate-700">Drilling & Measurement</span>
+                            <span class="px-3 py-1 bg-white border border-slate-200 rounded-full text-xs font-medium text-slate-700">Real-Time Drilling Data</span>
+                            <span class="px-3 py-1 bg-white border border-slate-200 rounded-full text-xs font-medium text-slate-700">Green Energy</span>
+                        </div>
+                    </div>
+                    <div class="mt-6 pt-4 border-t border-slate-200/70 flex justify-between items-center text-xs text-slate-500">
+                        <span>Faculty of Chemical Engineering</span>
+                        <a href="#contact" class="text-emerald-700 font-semibold hover:underline">Collaborate &rarr;</a>
+                    </div>
+                </div>
+
+                <!-- Member 8 -->
+                <div class="team-card bg-slate-50 rounded-2xl p-6 border border-slate-200/80 hover:border-emerald-400 hover:shadow-lg flex flex-col justify-between">
+                    <div>
+                        <div class="flex items-center gap-4 mb-5">
+                            <div class="w-16 h-16 rounded-2xl bg-gradient-to-br from-cyan-800 to-emerald-900 text-white flex items-center justify-center font-bold text-xl shadow-sm shrink-0">MI</div>
+                            <div>
+                                <span class="text-[11px] font-bold uppercase tracking-wider text-emerald-700">Research Fellow</span>
+                                <h4 class="text-lg font-bold text-slate-900 leading-snug">Ir. Dr. Muhamad Iqbal Hakim Mohd Tahir</h4>
+                            </div>
+                        </div>
+                        <div class="flex flex-wrap gap-2 mt-4">
+                            <span class="px-3 py-1 bg-white border border-slate-200 rounded-full text-xs font-medium text-slate-700">Solid Waste Management</span>
+                            <span class="px-3 py-1 bg-white border border-slate-200 rounded-full text-xs font-medium text-slate-700">Waste-to-Energy & Fuels from MSW</span>
+                            <span class="px-3 py-1 bg-white border border-slate-200 rounded-full text-xs font-medium text-slate-700">Wastewater & Leachate Treatment</span>
+                            <span class="px-3 py-1 bg-white border border-slate-200 rounded-full text-xs font-medium text-slate-700">Energy Audits</span>
+                        </div>
+                    </div>
+                    <div class="mt-6 pt-4 border-t border-slate-200/70 flex justify-between items-center text-xs text-slate-500">
+                        <span>Faculty of Chemical Engineering</span>
+                        <a href="#contact" class="text-emerald-700 font-semibold hover:underline">Collaborate &rarr;</a>
+                    </div>
+                </div>
+
+            </div>
+            
+            <div id="noTeamResults" class="hidden text-center py-8 text-slate-500 text-sm">
+                No researchers found matching your keyword. Try searching for "Energy", "Waste", "Carbon", or "Analytics".
+            </div>
+        </div>
+    </section>
+
+    <!-- NEW SECTION: PROGRAMMES & COMMUNITY OUTREACH -->
+    <section id="programmes" class="py-20 bg-slate-50 border-t border-slate-200">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="text-center max-w-3xl mx-auto mb-14">
+                <span class="text-xs font-bold tracking-widest text-emerald-700 uppercase">Outreach, Sustainability & STEM</span>
+                <h3 class="text-3xl sm:text-4xl font-bold text-slate-900 mt-2 mb-4">Programmes & Activities</h3>
+                <p class="text-slate-600">Bridging university research with grassroots community impact, environmental conservation, and youth STEM innovation.</p>
+            </div>
+
+            <div class="grid md:grid-cols-2 gap-8">
+                
+                <!-- Programme 1 -->
+                <article class="prog-card bg-white rounded-2xl overflow-hidden border border-slate-200/80 shadow-sm hover:shadow-xl flex flex-col justify-between">
+                    <div class="p-8">
+                        <div class="flex items-center justify-between gap-2 mb-4">
+                            <span class="px-3 py-1 rounded-full bg-emerald-50 text-emerald-700 text-xs font-bold">STEM & Youth Innovation</span>
+                            <span class="text-xs text-slate-500 font-medium"><i class="far fa-calendar-alt mr-1"></i> 12 Ogos 2026</span>
+                        </div>
+                        <h4 class="text-xl font-bold text-slate-900 mb-3 leading-snug">
+                            Carbon-X UiTM Fosters Youth Innovation at State-Level Carnival
+                        </h4>
+                        <p class="text-xs text-slate-500 mb-4"><i class="fas fa-map-marker-alt text-emerald-600 mr-1"></i> SK Bukit Kemuning 2 (SKBK2), Shah Alam</p>
+                        <p class="text-slate-600 text-sm leading-relaxed mb-6">
+                            Bertindak sebagai Rakan Strategik bersama Jabatan Pendidikan Negeri Selangor (JPNS) dalam menganjurkan Karnival Seni dan Reka Cipta Peringkat Negeri Selangor 2026, termasuk menggalas tugas sebagai juri rasmi Pertandingan Inovasi Bandar Pintar.
+                        </p>
+                    </div>
+                    <div class="px-8 pb-6">
+                        <button onclick="openModal('STEM & Youth Innovation • 12 Ogos 2026', 'Carbon-X UiTM Fosters Youth Innovation at State-Level Carnival', 'Kumpulan Penyelidik Carbon-X dari Fakulti Kejuruteraan Kimia UiTM Shah Alam menjadi penganjur bersama Karnival Seni dan Reka Cipta Peringkat Negeri Selangor 2026 di SK Bukit Kemuning 2 (SKBK2) bersama Jabatan Pendidikan Negeri Selangor (JPNS). Ahli pasukan turut menjadi juri rasmi Pertandingan Inovasi Bandar Pintar bagi memupuk pemikiran reka bentuk dan kelestarian dalam kalangan murid sekolah rendah.', ['Penganjuran Bersama JPNS & SK Bukit Kemuning 2', 'Juri Rasmi Pertandingan Inovasi Bandar Pintar', 'Pemerkasaan Kreativiti & STEM Peringkat Awal'])" class="text-sm font-bold text-emerald-700 hover:text-emerald-800 inline-flex items-center gap-2">
+                            Baca Laporan Penuh <i class="fas fa-arrow-right text-xs"></i>
+                        </button>
+                    </div>
+                </article>
+
+                <!-- Programme 2 -->
+                <article class="prog-card bg-white rounded-2xl overflow-hidden border border-slate-200/80 shadow-sm hover:shadow-xl flex flex-col justify-between">
+                    <div class="p-8">
+                        <div class="flex items-center justify-between gap-2 mb-4">
+                            <span class="px-3 py-1 rounded-full bg-teal-50 text-teal-700 text-xs font-bold">SDG & Blue Carbon</span>
+                            <span class="text-xs text-slate-500 font-medium"><i class="far fa-calendar-alt mr-1"></i> 5 – 6 Ogos 2026</span>
+                        </div>
+                        <h4 class="text-xl font-bold text-slate-900 mb-3 leading-snug">
+                            Bengkel Penulisan Laporan SDG & Penanaman 2,000 Pokok Bakau Sempena Hari Ozon Sedunia
+                        </h4>
+                        <p class="text-xs text-slate-500 mb-4"><i class="fas fa-map-marker-alt text-teal-600 mr-1"></i> Denai Tebuk Mendeling & Politeknik Sultan Idris Shah, Sabak Bernam</p>
+                        <p class="text-slate-600 text-sm leading-relaxed mb-6">
+                            Menyertai inisiatif pemuliharaan ekosistem pesisir pantai dengan penanaman 2,000 anak pokok bakau (karbon biru) seawal jam 4.00 pagi serta bengkel pelaporan impak karbon berstruktur selaras dengan kerangka SDG 13 dan SDG 15 PBB.
+                        </p>
+                    </div>
+                    <div class="px-8 pb-6">
+                        <button onclick="openModal('SDG & Blue Carbon • 5–6 Ogos 2026', 'Bengkel Penulisan Laporan SDG Melalui Penanaman Bakau', 'Dihadiri oleh barisan pengurusan tertinggi FKK UiTM Shah Alam (Prof. Madya Ir. Dr. Azil Bahari Alias @ Ales & Prof. Madya Ir. Ts. Dr. Nur Hashimah Alias), program dua hari ini menggabungkan aktiviti lapangan penanaman 2,000 anak pokok bakau di Denai Tebuk Mendeling dengan bengkel pengukuran metrik pengurangan karbon di Politeknik Sultan Idris Shah.', ['Penanaman 2,000 Anak Pokok Bakau (Karbon Biru)', 'Penyelarasan Laporan SDG 13 (Climate Action) & SDG 15 (Life on Land)', 'Latihan Pelaporan Impak bagi Geran Kelestarian & Dana CSR'])" class="text-sm font-bold text-teal-700 hover:text-teal-800 inline-flex items-center gap-2">
+                            Baca Laporan Penuh <i class="fas fa-arrow-right text-xs"></i>
+                        </button>
+                    </div>
+                </article>
+
+                <!-- Programme 3 -->
+                <article class="prog-card bg-white rounded-2xl overflow-hidden border border-slate-200/80 shadow-sm hover:shadow-xl flex flex-col justify-between">
+                    <div class="p-8">
+                        <div class="flex items-center justify-between gap-2 mb-4">
+                            <span class="px-3 py-1 rounded-full bg-sky-50 text-sky-700 text-xs font-bold">Strategic Collaboration</span>
+                            <span class="text-xs text-slate-500 font-medium"><i class="far fa-calendar-alt mr-1"></i> 28 Julai 2026</span>
+                        </div>
+                        <h4 class="text-xl font-bold text-slate-900 mb-3 leading-snug">
+                            Sesi Mesyuarat dan Kolaborasi Hari Inovasi Bersama SK Bukit Kemuning 2
+                        </h4>
+                        <p class="text-xs text-slate-500 mb-4"><i class="fas fa-map-marker-alt text-sky-600 mr-1"></i> SK Bukit Kemuning 2, Shah Alam</p>
+                        <p class="text-slate-600 text-sm leading-relaxed mb-6">
+                            Sesi perbincangan strategik bagi memperkukuh budaya penyelidikan dan reka cipta di peringkat sekolah, disusuli penyampaian trofi pengiktirafan serta Sijil Pencapaian kepada rakan kolaborator dan ahli pasukan inovasi.
+                        </p>
+                    </div>
+                    <div class="px-8 pb-6">
+                        <button onclick="openModal('Strategic Collaboration • 28 Julai 2026', 'Mesyuarat & Kolaborasi Hari Inovasi SKBK2', 'Pertemuan rasmi antara penyelidik UiTM dan warga pendidik SK Bukit Kemuning 2 bagi merangka hala tuju projek inovasi sekolah, penambahbaikan strategi pengajaran STEM, serta penyampaian trofi dan Sijil Pencapaian atas kejayaan kolaborasi strategik.', ['Perancangan Hala Tuju Projek Inovasi Sekolah', 'Perkongsian Strategi Pengajaran & Pencungkilan Bakat', 'Penyampaian Trofi & Sijil Penghargaan Kolaborator'])" class="text-sm font-bold text-sky-700 hover:text-sky-800 inline-flex items-center gap-2">
+                            Baca Laporan Penuh <i class="fas fa-arrow-right text-xs"></i>
+                        </button>
+                    </div>
+                </article>
+
+                <!-- Programme 4 -->
+                <article class="prog-card bg-white rounded-2xl overflow-hidden border border-slate-200/80 shadow-sm hover:shadow-xl flex flex-col justify-between">
+                    <div class="p-8">
+                        <div class="flex items-center justify-between gap-2 mb-4">
+                            <span class="px-3 py-1 rounded-full bg-amber-50 text-amber-700 text-xs font-bold">SULAM Green Tech Outreach</span>
+                            <span class="text-xs text-slate-500 font-medium"><i class="far fa-calendar-alt mr-1"></i> 2026</span>
+                        </div>
+                        <h4 class="text-xl font-bold text-slate-900 mb-3 leading-snug">
+                            UiTM’s Carbon-X Ignites Young Minds with Green Tech at STEAMFIT 2026
+                        </h4>
+                        <p class="text-xs text-slate-500 mb-4"><i class="fas fa-map-marker-alt text-amber-600 mr-1"></i> Sekolah Kebangsaan Olak Lempit, Banting</p>
+                        <p class="text-slate-600 text-sm leading-relaxed mb-6">
+                            Menerusi motto <em>"Minda Inovatif, Tubuh Aktif!"</em>, program SULAM STEAMFIT 2026 mempamerkan demonstrasi interaktif mengenai <strong>Subsurface Intelligence</strong> dan <strong>Sustainable Carbon Reduction</strong> kepada murid sekolah rendah.
+                        </p>
+                    </div>
+                    <div class="px-8 pb-6">
+                        <button onclick="openModal('SULAM Outreach • Banting', 'Program SULAM STEAMFIT 2026 at SK Olak Lempit', 'Diketuai oleh fasilitator UiTM (Dr. Siti Nurliyana Che Mohamed Hussein, Dr. Rabiatul Adawiyah Ali, dan Dr. Mazlinda Ab Rahman), program ini menggabungkan aktiviti fizikal dengan pameran teknologi hijau interaktif untuk memperkenalkan konsep tenaga mampan kepada generasi muda.', ['Pameran Subsurface Intelligence (Pemetaan Bawah Tanah & Sumber Tenaga)', 'Demonstrasi Sustainable Carbon Reduction & Teknologi Hijau', 'Pendekatan Hands-On STEAM Berteraskan Komuniti'])" class="text-sm font-bold text-amber-700 hover:text-amber-800 inline-flex items-center gap-2">
+                            Baca Laporan Penuh <i class="fas fa-arrow-right text-xs"></i>
+                        </button>
+                    </div>
+                </article>
+
+            </div>
+        </div>
+    </section>
+
+    <!-- INTERACTIVE CARBON IMPACT SIMULATOR -->
+    <section id="simulator" class="py-20 bg-slate-900 text-white">
+        <div class="max-w-5xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="text-center mb-12">
+                <span class="text-xs font-bold tracking-widest text-emerald-400 uppercase">Interactive Research Demo</span>
+                <h3 class="text-3xl font-bold mt-2">CCU & AI Process Optimization Simulator</h3>
+                <p class="text-slate-400 text-sm mt-2 max-w-2xl mx-auto">Adjust industrial emission volume and AI optimization efficiency to estimate potential CO₂ capture and energy savings.</p>
+            </div>
+
+            <div class="bg-slate-800/80 border border-slate-700 rounded-2xl p-8 grid md:grid-cols-2 gap-8 items-center">
+                <div class="space-y-6">
+                    <div>
+                        <div class="flex justify-between text-sm font-medium mb-2">
+                            <label for="emissionSlider">Baseline Industrial CO₂ Emissions (tons/yr)</label>
+                            <span id="emissionVal" class="text-emerald-400 font-bold">50,000 t</span>
+                        </div>
+                        <input type="range" id="emissionSlider" min="10000" max="200000" step="5000" value="50000" class="w-full accent-emerald-500 cursor-pointer">
+                    </div>
+
+                    <div>
+                        <div class="flex justify-between text-sm font-medium mb-2">
+                            <label for="efficiencySlider">CCU & AI Optimization Efficiency (%)</label>
+                            <span id="efficiencyVal" class="text-teal-300 font-bold">75%</span>
+                        </div>
+                        <input type="range" id="efficiencySlider" min="30" max="95" step="5" value="75" class="w-full accent-teal-400 cursor-pointer">
+                    </div>
+                </div>
+
+                <div class="bg-slate-950/70 rounded-xl p-6 border border-slate-700/80 space-y-4">
+                    <div class="flex justify-between items-center border-b border-slate-800 pb-4">
+                        <span class="text-slate-400 text-sm">Estimated CO₂ Captured</span>
+                        <span id="capturedResult" class="text-2xl font-extrabold text-emerald-400">37,500 tons/yr</span>
+                    </div>
+                    <div class="flex justify-between items-center">
+                        <span class="text-slate-400 text-sm">Equivalent Trees Planted</span>
+                        <span id="treesResult" class="text-xl font-bold text-teal-300">1,704,545 trees</span>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- CONTACT & FOOTER -->
+    <footer id="contact" class="bg-white border-t border-slate-200 pt-16 pb-12">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="grid md:grid-cols-2 gap-12 mb-12">
+                <!-- Contact Info -->
+                <div>
+                  <div class="flex items-center space-x-3 mb-6">
+    <img src="logo-carbonx.jpg" alt="Carbon-X UiTM Logo" class="h-12 w-auto object-contain">
+    <span class="font-bold text-xl text-slate-900">CARBON-X UiTM</span>
+</div>
+                    <p class="text-slate-600 text-sm leading-relaxed mb-6">
+                        <strong>Carbon-X Research Group</strong><br>
+                        Faculty of Chemical Engineering<br>
+                        Engineering Complex, Tuanku Abdul Halim Mu'adzam Shah<br>
+                        Universiti Teknologi MARA (UiTM)<br>
+                        40450 Shah Alam, Selangor Darul Ehsan, Malaysia
+                    </p>
+                    <div class="space-y-2 text-sm text-slate-700">
+                        <p><i class="fas fa-envelope text-emerald-600 w-5"></i> <a href="mailto:carbonx.uitm@gmail.com" class="hover:text-emerald-700 font-medium">carbonx.uitm@gmail.com</a></p>
+                        <p><i class="fas fa-phone text-emerald-600 w-5"></i> 03-5544 4289</p>
+                    </div>
+                </div>
+
+                <form action="https://formsubmit.co/carbonx.uitm@gmail.com" method="POST" class="space-y-4">
+    <!-- Tetapan tambahan untuk e-mel yang diterima -->
+    <input type="hidden" name="_subject" value="Pertanyaan Kolaborasi Baru - Laman Web Carbon-X UiTM">
+    <input type="hidden" name="_captcha" value="false">
+
+    <input type="text" name="name" required placeholder="Your Name / Institution" class="w-full px-4 py-2.5 rounded-lg border border-slate-300 text-sm focus:outline-none focus:border-emerald-600">
+    <input type="email" name="email" required placeholder="Email Address" class="w-full px-4 py-2.5 rounded-lg border border-slate-300 text-sm focus:outline-none focus:border-emerald-600">
+    <textarea name="message" rows="3" required placeholder="Research inquiry or partnership proposal..." class="w-full px-4 py-2.5 rounded-lg border border-slate-300 text-sm focus:outline-none focus:border-emerald-600"></textarea>
+    <button type="submit" class="w-full py-2.5 rounded-lg bg-emerald-700 hover:bg-emerald-800 text-white font-semibold text-sm transition">
+        Send Inquiry
+    </button>
+</form>
+                    <div id="formSuccess" class="hidden mt-4 p-3 rounded-lg bg-emerald-100 text-emerald-800 text-xs font-semibold">
+                        <i class="fas fa-check-circle mr-1"></i> Thank you! Your inquiry has been prepared for Carbon-X UiTM.
+                    </div>
+                </div>
+            </div>
+
+            <div class="border-t border-slate-200 pt-8 flex flex-col sm:flex-row justify-between items-center text-xs text-slate-500">
+                <p>&copy; 2026 Carbon-X Research Group, Universiti Teknologi MARA (UiTM). All rights reserved.</p>
+                <p class="mt-2 sm:mt-0">Harnessing Intelligence for Sustainable Solutions</p>
+            </div>
+        </div>
+    </footer>
+
+    <!-- UNIVERSAL DETAIL MODAL -->
+    <div id="detailModal" class="hidden fixed inset-0 z-50 bg-slate-900/60 backdrop-blur-sm flex items-center justify-center p-4">
+        <div class="bg-white rounded-2xl max-w-xl w-full p-8 shadow-2xl modal-animate relative max-h-[90vh] overflow-y-auto">
+            <button onclick="closeModal()" class="absolute top-5 right-5 text-slate-400 hover:text-slate-700">
+                <i class="fas fa-times text-xl"></i>
+            </button>
+            <span id="modalTag" class="text-xs font-bold uppercase tracking-wider text-emerald-700"></span>
+            <h3 id="modalTitle" class="text-2xl font-bold text-slate-900 mt-1 mb-3"></h3>
+            <p id="modalDesc" class="text-slate-600 text-sm leading-relaxed mb-5"></p>
+            <h4 class="text-xs font-bold uppercase text-slate-500 mb-2">Key Highlights:</h4>
+            <ul id="modalList" class="space-y-2 text-sm text-slate-700 mb-6"></ul>
+            <button onclick="closeModal()" class="w-full py-2.5 rounded-lg bg-slate-900 text-white text-sm font-semibold hover:bg-emerald-700 transition">
+                Close Window
+            </button>
+        </div>
+    </div>
+
+    <!-- INTERACTIVE JAVASCRIPT -->
+    <script>
+        // 1. Mobile Menu Toggle
+        const mobileBtn = document.getElementById('mobile-menu-btn');
+        const mobileMenu = document.getElementById('mobile-menu');
+        mobileBtn.addEventListener('click', () => {
+            mobileMenu.classList.toggle('hidden');
+        });
+
+        // 2. Mission / Vision Switcher
+        function switchMV(type) {
+            const tabM = document.getElementById('tab-mission');
+            const tabV = document.getElementById('tab-vision');
+            const contentM = document.getElementById('content-mission');
+            const contentV = document.getElementById('content-vision');
+
+            if (type === 'mission') {
+                tabM.classList.add('border-emerald-600', 'text-emerald-700');
+                tabM.classList.remove('border-transparent', 'text-slate-500');
+                tabV.classList.remove('border-emerald-600', 'text-emerald-700');
+                tabV.classList.add('border-transparent', 'text-slate-500');
+                contentM.classList.remove('hidden');
+                contentV.classList.add('hidden');
+            } else {
+                tabV.classList.add('border-emerald-600', 'text-emerald-700');
+                tabV.classList.remove('border-transparent', 'text-slate-500');
+                tabM.classList.remove('border-emerald-600', 'text-emerald-700');
+                tabM.classList.add('border-transparent', 'text-slate-500');
+                contentV.classList.remove('hidden');
+                contentM.classList.add('hidden');
+            }
+        }
+
+        // 3. Initiative Cards Filtering
+        function filterInitiatives(category, clickedBtn) {
+            const cards = document.querySelectorAll('.initiative-card');
+            const buttons = document.querySelectorAll('.filter-btn');
+
+            buttons.forEach(btn => {
+                btn.classList.remove('bg-emerald-600', 'text-white');
+                btn.classList.add('bg-white', 'text-slate-600');
+            });
+            clickedBtn.classList.remove('bg-white', 'text-slate-600');
+            clickedBtn.classList.add('bg-emerald-600', 'text-white');
+
+            cards.forEach(card => {
+                if (category === 'all' || card.dataset.category === category) {
+                    card.classList.remove('hidden-card');
+                } else {
+                    card.classList.add('hidden-card');
+                }
+            });
+        }
+
+        // 4. Interactive Research Team Search
+        function searchTeam() {
+            const input = document.getElementById('teamSearchInput').value.toLowerCase();
+            const cards = document.querySelectorAll('.team-card');
+            let visibleCount = 0;
+
+            cards.forEach(card => {
+                const text = card.innerText.toLowerCase();
+                if (text.includes(input)) {
+                    card.classList.remove('hidden-card');
+                    visibleCount++;
+                } else {
+                    card.classList.add('hidden-card');
+                }
+            });
+
+            const noResults = document.getElementById('noTeamResults');
+            if (visibleCount === 0) {
+                noResults.classList.remove('hidden');
+            } else {
+                noResults.classList.add('hidden');
+            }
+        }
+
+        // 5. Universal Modal Popup (Initiatives & Programmes)
+        function openModal(tag, title, desc, items) {
+            document.getElementById('modalTag').innerText = tag;
+            document.getElementById('modalTitle').innerText = title;
+            document.getElementById('modalDesc').innerText = desc;
+            const list = document.getElementById('modalList');
+            list.innerHTML = '';
+            items.forEach(item => {
+                list.innerHTML += `<li class="flex items-start gap-2"><i class="fas fa-check text-emerald-600 mt-1"></i> <span>${item}</span></li>`;
+            });
+            document.getElementById('detailModal').classList.remove('hidden');
+        }
+
+        function closeModal() {
+            document.getElementById('detailModal').classList.add('hidden');
+        }
+
+        // 6. Carbon Impact Simulator Logic
+        const emissionSlider = document.getElementById('emissionSlider');
+        const efficiencySlider = document.getElementById('efficiencySlider');
+
+        function updateSimulator() {
+            const emissions = parseInt(emissionSlider.value);
+            const efficiency = parseInt(efficiencySlider.value);
+            const captured = Math.round(emissions * (efficiency / 100));
+            const trees = Math.round(captured * 45.45);
+
+            document.getElementById('emissionVal').innerText = emissions.toLocaleString() + ' t';
+            document.getElementById('efficiencyVal').innerText = efficiency + '%';
+            document.getElementById('capturedResult').innerText = captured.toLocaleString() + ' tons/yr';
+            document.getElementById('treesResult').innerText = trees.toLocaleString() + ' trees';
+        }
+
+        emissionSlider.addEventListener('input', updateSimulator);
+        efficiencySlider.addEventListener('input', updateSimulator);
+
+// 7. Contact Form Submission Feedback
+document.getElementById('contactForm').addEventListener('submit', function(e) {
+    e.preventDefault();
+    document.getElementById('formSuccess').classList.remove('hidden');
+    this.reset();
+});
+    </script>
+</body>
+</html>
